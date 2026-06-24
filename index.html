@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- YouTube/Maps embeds require a valid Referer; this guarantees one is sent even on hosts whose headers suppress it (fixes YT Error 153). -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Szklana Kuźnia — Poczuj magię szkła · Pracownia szkła artystycznego</title>
+  <meta name="description"
+    content="Autorska pracownia szkła artystycznego u podnóża Gór Izerskich. Szkło tworzone metodą fusingu, galeria, mini muzeum oraz warsztaty dla grup i indywidualnych uczestników. Wolimierz." />
+  <meta property="og:title" content="Szklana Kuźnia — Poczuj magię szkła" />
+  <meta property="og:description"
+    content="Pracownia szkła artystycznego u podnóża Gór Izerskich. Fusing, galeria, warsztaty." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" />
+  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+  <link rel="icon" href="assets/img/logo/logo.png" />
+</head>
+
+<body>
+
+  <!-- Skip to content (a11y) -->
+  <a class="skip-link" href="#about">Przejdź do treści</a>
+
+  <!-- Preloader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-mark">Szklana Kuźnia</div>
+      <div class="loader-bar"><span id="loaderBar"></span></div>
+      <div class="loader-pct" id="loaderPct">0%</div>
+    </div>
+  </div>
+
+  <!-- Background FX -->
+  <div class="bg-fx" id="bgfx"></div>
+  <div class="bg-grain"></div>
+
+  <!-- Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand"><span class="spark"></span> Szklana Kuźnia</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">O mnie</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#muzeum">Galeria</a>
+        <a href="#warsztaty">Warsztaty</a>
+        <a href="#sklep">Sklep</a>
+        <a href="#media">Media</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="nav-status" id="navStatus" data-cta="visit" aria-live="polite">
+          <span class="ns-dot"></span>
+          <span class="ns-text"><b id="navStatusLabel">Sprawdzam…</b><small id="navStatusSub">godziny
+              otwarcia</small></span>
+        </button>
+        <button class="icon-btn theme-btn" id="themeBtn" aria-label="Zmień motyw">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="4.2" />
+            <path
+              d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8" />
+          </svg>
+        </button>
+        <button type="button" class="nav-cta" data-cta="visit">Umów wizytę</button>
+        <button class="icon-btn burger" id="burger" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mm-status" id="mmStatus">
+      <span class="ns-dot"></span>
+      <span class="ns-text"><b id="mmStatusLabel">Sprawdzam…</b><small id="mmStatusSub">godziny otwarcia</small></span>
+    </div>
+    <nav aria-label="Menu mobilne">
+      <a href="#about">O mnie</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#muzeum">Galeria</a>
+      <a href="#warsztaty">Warsztaty</a>
+      <a href="#sklep">Sklep</a>
+      <a href="#media">Media</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <h1 class="sr-only">Szklana Kuźnia — Pracownia szkła artystycznego</h1>
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero">
+      <video class="hero-video-bg" src="assets/video/campaign/segments/segment-01-outdoor.mp4" autoplay loop muted
+        playsinline aria-hidden="true"></video>
+      <div class="hero-gradient" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-tag reveal-hero">
+          <span class="hero-tag-line"></span>
+          Pracownia szkła artystycznego
+        </div>
+        <div class="hero-title">
+          <span class="hero-line">Szklana</span>
+          <span class="hero-line"><em>Kuźnia</em></span>
+        </div>
+        <p class="hero-sub">Fusing · Szkło palnikowe · Malowanie · Grawerowanie · Monotypia</p>
+        <div class="hero-cta">
+          <button type="button" class="btn btn-primary magnetic" data-cta="visit">Umów wizytę
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+          <a href="#portfolio" class="btn btn-ghost magnetic">Zobacz portfolio</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Przewiń</span>
+        <div class="scroll-line">
+          <div class="scroll-line-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Fusing</span><i class="dot"></i><span>Szkło palnikowe</span><i class="dot"></i><span>Malowanie na
+          szkle</span><i class="dot"></i><span>Grawerowanie</span><i class="dot"></i><span>Monotypia</span><i
+          class="dot"></i>
+        <span>Fusing</span><i class="dot"></i><span>Szkło palnikowe</span><i class="dot"></i><span>Malowanie na
+          szkle</span><i class="dot"></i><span>Grawerowanie</span><i class="dot"></i><span>Monotypia</span><i
+          class="dot"></i>
+      </div>
+    </div>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-collage" data-parallax-group>
+          <figure class="f1" data-depth="0.1"><img src="assets/img/studio/studio-3.jpg" alt="Pracownia Szklana Kuźnia"
+              loading="lazy" decoding="async" /></figure>
+          <figure class="f2" data-depth="0.24"><img src="assets/img/studio/studio-2.jpg"
+              alt="Magdalena Kuźniarz przy pracowni zimą" loading="lazy" decoding="async" /></figure>
+          <span class="tag">u podnóża Gór Izerskich</span>
+        </div>
+        <div class="about-body">
+          <div class="sec-tag reveal">O mnie</div>
+          <h2 class="sec-title reveal">Pracownia, w której <span class="it">szkło ożywa</span></h2>
+          <p class="lead reveal">„Szkłem zajęłam się po przeprowadzce w Izery. Tu są tradycje szklarskie — widocznie nie
+            mogło być inaczej.”</p>
+          <p class="reveal">Magdalena Kuźniarz — absolwentka Akademii Sztuk Pięknych we Wrocławiu, Wydział Architektury
+            Wnętrz i Wzornictwa Przemysłowego. Moim dyplomem był zestaw sztućców; po latach dorabiam do niego szklane
+            talerze.</p>
+          <p class="reveal">Doświadczenie projektowe świetnie sprawdza się w pracy ze szkłem. Solidna szkoła malarstwa i
+            rysunku w pracowni prof. Stanisława Kortyki zaowocowała miłością do monotypii — jednej z moich ulubionych
+            form pracy z dziećmi. Przy pracowni znajduje się galeria szkła oraz mini muzeum.</p>
+          <div class="sign reveal">Magdalena Kuźniarz<small>Założycielka · Szklana Kuźnia</small></div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="stats" data-stagger>
+          <div class="stat"><b data-count="2008">0</b><span>od roku — w sercu Izerów</span></div>
+          <div class="stat"><b data-count="6">0</b><span>technik warsztatowych</span></div>
+          <div class="stat"><b data-count="1000" data-suffix="+">0</b><span>szklanych dzieł</span></div>
+          <div class="stat"><b data-count="4">0</b><span>min. wiek uczestnika</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROCES ===================== -->
+    <section class="section" id="proces" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag reveal">Jak powstaje</div>
+            <h2 class="sec-title reveal">Od pomysłu do <span class="it">szklanego dzieła</span></h2>
+          </div>
+          <p class="sec-desc reveal">Fusing to wytapianie szkła w wysokiej temperaturze. Każdy przedmiot przechodzi
+            przez cztery etapy — od szkicu po finalny szlif.</p>
+        </div>
+        <div class="process-grid" data-stagger>
+          <div class="step">
+            <div class="step-img">
+              <img src="assets/img/workshops/w5.jpg" alt="Projektowanie i malowanie na szkle" loading="lazy" />
+              <span class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path
+                    d="M12 19l7-7 3 3-7 7-3-3zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.6 7.6M11 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />
+                </svg></span>
+              <span class="step-num">01</span>
+            </div>
+            <h4>Projekt</h4>
+            <p>Rysunek i dobór kolorów. Razem ustalamy kształt, motyw i charakter przyszłej pracy.</p>
+          </div>
+          <div class="step">
+            <div class="step-img">
+              <img src="assets/img/workshops/w10.jpg" alt="Cięcie szkła w pracowni" loading="lazy" />
+              <span class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M6 9 3 6l3-3 3 3M6 6v12a3 3 0 0 0 3 3h0M9.5 14.5 21 3M14 9l7 7-3 3-7-7" />
+                </svg></span>
+              <span class="step-num">02</span>
+            </div>
+            <h4>Cięcie i układanie</h4>
+            <p>Wycinanie elementów z barwnych szyb i komponowanie ich w precyzyjną mozaikę.</p>
+          </div>
+          <div class="step">
+            <div class="step-img">
+              <img src="assets/img/portfolio/p10.jpg" alt="Szkło wytapiane w piecu" loading="lazy" />
+              <span class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M8 3v4M12 3v4M16 3v4M5 11h14l-1.2 8.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 11z" />
+                </svg></span>
+              <span class="step-num">03</span>
+            </div>
+            <h4>Wytop w piecu</h4>
+            <p>Szkło spaja się w piecu w ponad 800°C, łącząc warstwy w jedną, gładką formę.</p>
+          </div>
+          <div class="step">
+            <div class="step-img">
+              <img src="assets/img/portfolio/p1.jpg" alt="Gotowa patera ze szkła" loading="lazy" />
+              <span class="step-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 3l2.4 5 5.6.5-4.2 3.7 1.3 5.5L12 20l-5.1 2.7 1.3-5.5L4 13.5 9.6 13 12 3z" />
+                </svg></span>
+              <span class="step-num">04</span>
+            </div>
+            <h4>Szlif i finisz</h4>
+            <p>Krawędzie są szlifowane i wygładzane — dzieło jest gotowe, by trafić do Twojego domu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section class="section" id="portfolio">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag reveal">Portfolio</div>
+            <h2 class="sec-title reveal">Przedmioty codzienne, <span class="it">które są sztuką</span></h2>
+          </div>
+          <p class="sec-desc reveal">Każda praca powstaje ręcznie metodą fusingu — wytapiana w piecu szklarskim,
+            malowana i zdobiona. Filtruj według kategorii i kliknij, by powiększyć.</p>
+        </div>
+        <div class="filters reveal" id="filters">
+          <button class="active" data-filter="all">Wszystko</button>
+          <button data-filter="patery">Patery</button>
+          <button data-filter="naczynia">Naczynia</button>
+          <button data-filter="sztucce">Sztućce</button>
+          <button data-filter="dekoracje">Dekoracje</button>
+        </div>
+
+        <div class="orbit reveal" id="orbit">
+          <div class="orbit-ring" id="orbitRing"></div>
+
+          <button class="orbit-hub" id="orbitHub" type="button" aria-label="Zamknij widok kolekcji">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+            <span>Zamknij</span>
+          </button>
+
+          <figure class="orbit-stage" id="orbitStage">
+            <img id="orbitImg" src="" alt="" draggable="false" />
+            <button class="orbit-expand" id="orbitExpand" type="button" aria-label="Pokaż całą kolekcję">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="3" />
+                <circle cx="12" cy="3.5" r="1.6" />
+                <circle cx="12" cy="20.5" r="1.6" />
+                <circle cx="3.5" cy="12" r="1.6" />
+                <circle cx="20.5" cy="12" r="1.6" />
+                <circle cx="6" cy="6" r="1.4" />
+                <circle cx="18" cy="18" r="1.4" />
+                <circle cx="18" cy="6" r="1.4" />
+                <circle cx="6" cy="18" r="1.4" />
+              </svg>
+              Cała kolekcja
+            </button>
+            <figcaption class="orbit-cap"><b id="orbitTitle"></b><span id="orbitTag"></span></figcaption>
+          </figure>
+
+          <button class="orbit-nav prev" id="orbitPrev" type="button" aria-label="Poprzednia praca"><svg
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M15 6l-6 6 6 6" />
+            </svg></button>
+          <button class="orbit-nav next" id="orbitNext" type="button" aria-label="Następna praca"><svg
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M9 6l6 6-6 6" />
+            </svg></button>
+
+          <div class="orbit-hint">Przeciągnij, aby obracać · kliknij zdjęcie, aby wybrać</div>
+          <div class="orbit-count"><b id="orbitNum">01</b> / <span id="orbitTotal">24</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MINI MUZEUM ===================== -->
+    <section class="museum" id="muzeum">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag reveal">Galeria & mini muzeum</div>
+            <h2 class="sec-title reveal">Przy pracowni czeka <span class="it">cała kolekcja</span></h2>
+          </div>
+          <p class="sec-desc reveal">Obok pracowni znajduje się galeria szkła oraz mini muzeum. Zajrzyj za kulisy —
+            wystawy, instalacje i lata pracy ze szkłem.</p>
+        </div>
+      </div>
+      <div class="mz-mask">
+        <div class="mz-row a" id="mzRowA"></div>
+        <div class="mz-row b" id="mzRowB"></div>
+      </div>
+
+      <div class="wrap">
+        <div class="tour reveal">
+          <div class="tour-head">
+            <div class="sec-tag">360° · Wirtualny spacer</div>
+            <h3>Zwiedź galerię <span class="it">bez wychodzenia z domu</span></h3>
+            <p>Rozejrzyj się po wnętrzu Szklanej Kuźni w pełnej panoramie 360°. Przeciągnij, aby obrócić widok i zajrzeć
+              w każdy zakątek pracowni.</p>
+          </div>
+          <div class="tour-frame" id="tourFrame"
+            data-pano="https://www.google.com/maps/embed?pb=!4v1717450000000!6m8!1m7!1sAF1QipNlMFZ4AoV1RGSCH9Amh_g3ay-vicfXLz_-w6SV!2m2!1d50.8393591!2d15.5299812!3f333.39!4f-43.6!5f0.7820865974627469">
+            <img class="tour-poster-img" src="assets/img/museum/m05.jpg"
+              alt="Wnętrze galerii i mini muzeum Szklana Kuźnia" loading="lazy" />
+            <span class="tour-badge">360°</span>
+            <div class="tour-overlay">
+              <button class="tour-play" id="tourPlay" aria-label="Rozpocznij wirtualny spacer 360 stopni">
+                <span class="tp-ring"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7L8 5z" />
+                  </svg></span>
+                <span class="tp-label">Rozpocznij spacer 360°</span>
+              </button>
+            </div>
+            <button class="tour-fs" id="tourFs" type="button" aria-label="Otwórz na pełnym ekranie">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path
+                  d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3" />
+              </svg>
+            </button>
+            <span class="tour-hint" id="tourHint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 3a9 9 0 1 0 9 9M12 3v9l6.4 6.4M12 3a9 9 0 0 1 8.5 6" />
+              </svg>
+              Przeciągnij, aby się rozejrzeć
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WARSZTATY ===================== -->
+    <section class="section" id="warsztaty">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag reveal">Warsztaty</div>
+            <h2 class="sec-title reveal">Wyczaruj <span class="it">własne</span> dzieło ze szkła</h2>
+          </div>
+          <p class="sec-desc reveal">Dla grup oraz uczestników indywidualnych. Prowadzi Magda Kuźniarz. Najedź na
+            ofertę, aby zobaczyć zdjęcia, rozwiń, by poznać szczegóły.</p>
+        </div>
+        <div class="work-grid">
+          <div class="work-media" id="workMedia">
+            <img src="assets/img/workshops/w2.jpg" class="show" data-idx="0" alt="Warsztaty fusingu" decoding="async" />
+            <img src="assets/img/workshops/w4.jpg" data-idx="1" alt="Warsztaty szkła palnikowego" loading="lazy"
+              decoding="async" />
+            <img src="assets/img/workshops/w6.jpg" data-idx="2" alt="Zdobienie szkła" loading="lazy" decoding="async" />
+            <img src="assets/img/workshops/w8.jpg" data-idx="3" alt="Malowanie na szkle" loading="lazy"
+              decoding="async" />
+            <img src="assets/img/workshops/w3.jpg" data-idx="4" alt="Grawerowanie na szkle" loading="lazy"
+              decoding="async" />
+            <img src="assets/img/workshops/w9.jpg" data-idx="5" alt="Monotypia i malarstwo" loading="lazy"
+              decoding="async" />
+            <span class="wm-label">Pracownia · Wolimierz</span>
+          </div>
+          <div class="acc" id="acc"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKLEP ===================== -->
+    <section class="section" id="sklep">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag reveal">Sklep</div>
+            <h2 class="sec-title reveal">Zabierz <span class="it">kawałek</span> szkła do domu</h2>
+          </div>
+          <p class="sec-desc reveal">Wybrane, unikatowe przedmioty z naszej galerii. Każdy egzemplarz jest jedyny w
+            swoim rodzaju.</p>
+        </div>
+        <div class="shop-stage reveal" id="shopStage">
+          <div class="shop-carousel">
+            <button class="shop-nav prev" id="shopPrev" type="button" aria-label="Poprzedni produkt">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M15 6l-6 6 6 6" />
+              </svg>
+            </button>
+
+            <div class="swiper shop-swiper" id="shopSwiper">
+              <div class="swiper-wrapper" id="shopSlides"></div>
+              <div class="swiper-pagination shop-pagination"></div>
+            </div>
+
+            <button class="shop-nav next" id="shopNext" type="button" aria-label="Następny produkt">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="shop-detail" id="shopDetail" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MEDIA / PRASA ===================== -->
+    <section class="section media" id="media">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag reveal">Prasa & media</div>
+            <h2 class="sec-title reveal">Mówią o nas <span class="it">w całej Polsce</span></h2>
+          </div>
+          <p class="sec-desc reveal">Reportaże telewizyjne, audycje radiowe i artykuły w magazynach o sztuce i
+            rzemiośle. Obejrzyj, posłuchaj i przeczytaj historie o Szklanej Kuźni.</p>
+        </div>
+
+        <!-- featured film -->
+        <div class="vfeat reveal" id="mediaFeatured"></div>
+
+        <!-- secondary videos -->
+        <div class="vgrid reveal" id="mediaVideos"></div>
+
+        <!-- press & radio articles -->
+        <div class="press-grid" data-stagger id="mediaPress"></div>
+
+        <!-- outlet trust wall -->
+        <div class="outlets reveal">
+          <div class="ol-label">Publikacje i wystąpienia</div>
+          <div class="ol-wall" id="mediaOutlets"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA BAND ===================== -->
+    <section class="section" id="odwiedz" style="padding-top:0">
+      <div class="wrap">
+        <div class="cta-band reveal">
+          <div class="cta-bg"><img src="assets/img/portfolio/p1.jpg" alt="" aria-hidden="true" loading="lazy"
+              decoding="async" /></div>
+          <div class="inner">
+            <div class="sec-tag">Odwiedź nas</div>
+            <h2>Poczuj magię szkła <span class="it">na żywo</span></h2>
+            <p>Zapraszamy do pracowni u podnóża Gór Izerskich — na zwiedzanie galerii, zakupy i własnoręczne warsztaty.
+              Znajdziesz nas też w Dolinie Pałaców i Ogrodów w Łomnicy.</p>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-primary magnetic" data-cta="visit">Umów wizytę
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+              <a href="#warsztaty" class="btn btn-ghost magnetic">Zobacz warsztaty</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KONTAKT ===================== -->
+    <section class="section" id="kontakt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-tag reveal">Kontakt</div>
+            <h2 class="sec-title reveal">Zaplanujmy <span class="it">Twoją</span> wizytę</h2>
+          </div>
+          <p class="sec-desc reveal">Zapraszamy do kontaktu przed wizytą stacjonarną. Znajdziecie nas również w sercu
+            Doliny Pałaców i Ogrodów w Łomnicy.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a class="line reveal" href="tel:+48669480669">
+              <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path
+                    d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+                </svg></span>
+              <div><span>Telefon</span><b>+48 669 480 669</b></div>
+            </a>
+            <a class="line reveal" href="mailto:kuznia@szklanakuznia.pl">
+              <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg></span>
+              <div><span>E-mail</span><b>kuznia@szklanakuznia.pl</b></div>
+            </a>
+            <div class="line reveal">
+              <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg></span>
+              <div><span>Pracownia</span><b>Wolimierz 191, 59-820 Wolimierz</b></div>
+            </div>
+            <div class="line reveal">
+              <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg></span>
+              <div><span>Galeria & mini muzeum</span><b>Zwiedzanie po umówieniu</b></div>
+            </div>
+
+            <div class="vom-wrap reveal">
+              <div class="vom" id="vom" data-address="Wolimierz 191, 59-820 Wolimierz">
+                <div class="vom-bg"></div>
+                <div class="vom-label">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M9 20 3 17V4l6 3m0 13 6-3m-6 3V7m6 10 6 3V7l-6-3m0 13V4m0 0L9 7" />
+                  </svg>
+                  <span>Zobacz na mapie</span>
+                </div>
+                <div class="vom-mapwrap" id="vomMapwrap"></div>
+                <div class="vom-spinner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12a9 9 0 1 1-6.2-8.5" stroke-linecap="round" />
+                  </svg></div>
+                <span class="vom-pin">Wolimierz 191 · Góry Izerskie</span>
+                <button class="vom-close" id="vomClose" type="button" aria-label="Zamknij mapę"><svg viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M6 6l12 12M18 6 6 18" />
+                  </svg></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta reveal">
+            <span class="cc-tag">Napisz do nas</span>
+            <h3>Masz pytanie lub chcesz <span class="it">umówić wizytę?</span></h3>
+            <p>Napisz bezpośrednio przez WhatsApp lub e-mail — wiadomość przygotujemy za Ciebie, wystarczy ją wysłać.
+              Odpowiadamy najszybciej, jak to możliwe.</p>
+            <div class="cc-actions">
+              <button class="cc-btn wa" type="button" data-cta="visit" data-channel="wa">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.250-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.6 6.6 0 0 1-2-1.2 7.4 7.4 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-2c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1c0 1.3.9 2.5 1 2.7s1.9 2.9 4.5 4c1.7.8 2.4.8 3.2.7.5 0 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3Z" />
+                </svg>
+                <span><b>WhatsApp</b><small>+48 669 480 669</small></span>
+              </button>
+              <button class="cc-btn mail" type="button" data-cta="visit" data-channel="mail">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+                <span><b>E-mail</b><small>kuznia@szklanakuznia.pl</small></span>
+              </button>
+            </div>
+            <p class="cc-note">Lub zadzwoń: <a href="tel:+48669480669">+48 669 480 669</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="footer-logo"><span class="spark"></span> Szklana Kuźnia</a>
+          <p>Pracownia szkła artystycznego tworzonego metodą fusingu u podnóża Gór Izerskich — galeria, mini muzeum i
+            warsztaty.</p>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/szklanakuznia" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H8v3h2v6h3v-6h2.5l.5-3H13v-2a1 1 0 0 1 1-1Z" />
+            </svg>
+          </a>
+          <a href="https://szklanakuznia.pl" target="_blank" rel="noopener" aria-label="Strona internetowa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+            </svg>
+          </a>
+          <a href="tel:+48669480669" aria-label="Telefon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+            </svg>
+          </a>
+          <a href="mailto:kuznia@szklanakuznia.pl" aria-label="E-mail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Nawigacja w stopce">
+        <a href="#about">O mnie</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#muzeum">Galeria</a>
+        <a href="#warsztaty">Warsztaty</a>
+        <a href="#sklep">Sklep</a>
+        <a href="#media">Media</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Szklana Kuźnia · Magdalena Kuźniarz</span>
+        <a class="footer-addr" href="#kontakt">Wolimierz 191, 59-820 Wolimierz · +48 669 480 669</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Zamknij"><svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.8">
+        <path d="M6 6l12 12M18 6 6 18" />
+      </svg></button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Poprzednie"><svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.8">
+        <path d="M15 6l-6 6 6 6" />
+      </svg></button>
+    <img id="lbImg" src="" alt="" />
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Następne"><svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.8">
+        <path d="M9 6l6 6-6 6" />
+      </svg></button>
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+
+  <!-- Contact choice modal (e-mail / WhatsApp with prefilled message) -->
+  <div class="cmodal" id="ctaModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ctaModalTitle">
+    <div class="cmodal-backdrop" data-cta-close></div>
+    <div class="cmodal-card">
+      <button class="cmodal-close" type="button" data-cta-close aria-label="Zamknij">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+      <span class="cmodal-tag" id="ctaModalTag">Kontakt</span>
+      <h3 id="ctaModalTitle">Jak chcesz się skontaktować?</h3>
+      <p id="ctaModalSub">Wybierz wygodny sposób — wiadomość będzie już wypełniona.</p>
+      <div class="cmodal-actions">
+        <a class="cmodal-btn wa" id="ctaWhatsApp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.250-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.6 6.6 0 0 1-2-1.2 7.4 7.4 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-2c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1c0 1.3.9 2.5 1 2.7s1.9 2.9 4.5 4c1.7.8 2.4.8 3.2.7.5 0 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3Z" />
+          </svg>
+          <span><b>WhatsApp</b><small>+48 669 480 669</small></span>
+        </a>
+        <a class="cmodal-btn mail" id="ctaEmail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3 7 9 6 9-6" />
+          </svg>
+          <span><b>E-mail</b><small>kuznia@szklanakuznia.pl</small></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent quick actions (mobile) -->
+  <div class="mobile-bar" id="mobileBar" aria-label="Szybki kontakt">
+    <a class="mb-btn" id="mbCall" href="tel:+48669480669">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+      </svg>
+      <span>Zadzwoń</span>
+    </a>
+    <a class="mb-btn wa" id="mbWa" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path
+          d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.25-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.6 6.6 0 0 1-2-1.2 7.4 7.4 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.5.2-.4v-.4l-.8-2c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1c0 1.3.9 2.5 1 2.7s1.9 2.9 4.5 4c1.7.8 2.4.8 3.2.7.5 0 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3Z" />
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <button type="button" class="mb-btn primary" data-cta="visit">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+        <path d="M8 2v4M16 2v4M3 10h18M5 6h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" />
+      </svg>
+      <span>Umów wizytę</span>
+    </button>
+  </div>
+
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/lenis.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+
+</html>

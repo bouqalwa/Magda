@@ -1,0 +1,85 @@
+{
+  "title": "Szklana Kuźnia — 60s Campaign Film",
+  "model": "seedance_2_0",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "segment_duration": 15,
+  "total_duration": 60,
+  "generation_order": [
+    "segment-01-outdoor",
+    "segment-02-macro",
+    "segment-03-workshop",
+    "segment-04-products-hero"
+  ],
+  "asset_source": "site/assets/img (97 glass-art images; root assets/img excluded — unrelated stock photos)",
+  "segments": [
+    {
+      "id": "segment-01-outdoor",
+      "timecode": "0:00–0:15",
+      "start_frame": "studio/studio-2.jpg",
+      "end_frame": "portfolio/p3.jpg",
+      "reference_images": [
+        "studio/weranda.jpg",
+        "banners/ban1.jpg",
+        "museum/m28.jpg",
+        "portfolio/p10.jpg",
+        "studio/szk.jpg"
+      ],
+      "camera": "Slow stabilized glide forward from stone gate through garden toward outdoor glass sculpture on sandstone",
+      "lighting": "Soft overcast natural daylight, gentle side fill",
+      "transition_intent": "End on circular fused-glass plate among mossy stones — bridge into macro material study",
+      "prompt": "Award-winning cinematic brand film for Szklana Kuźnia handmade glass art, photorealistic 720p, 16:9. Opening on the real stone-gate entrance to the glass forge estate: dry-stacked stone pillars, weathered wooden gate, soft overcast natural light, shallow depth of field. Slow elegant cinematic glide forward — like a stabilized drone at eye level — drifting past the gate into the garden grounds. Reveal the stone-and-stucco workshop house with dark tile roof, green lawn, climbing vines on white walls, and outdoor glass sculptures on stone bases exactly as in the reference photos. White dogs may appear naturally in background. Warm documentary-real color grade, grounded and premium, no surreal effects. Camera continues smoothly toward a circular fused-glass artwork resting on sandstone blocks in the garden — the exact piece from references with amber-gold interior, seed bubbles, and organic rim. End frame must match the provided end reference: tight composition on that glass plate among mossy stones, ready to continue naturally into macro detail in the next segment. Preserve identity of every object, building, and texture from reference images only — do not invent new elements.",
+      "job_id": "6bce8f74-8caa-4bda-8581-3e21ec59e9a9"
+    },
+    {
+      "id": "segment-02-macro",
+      "timecode": "0:15–0:30",
+      "start_frame": "prior_segment_last_frame OR portfolio/p1.jpg",
+      "end_frame": "workshops/w1.jpg",
+      "reference_images": [
+        "portfolio/p1.jpg",
+        "portfolio/p2.jpg",
+        "portfolio/p4.jpg",
+        "portfolio/p5.jpg",
+        "museum/m04a.jpg"
+      ],
+      "camera": "Slow arc and push-in across glass surfaces — bubbles, amber layers, metallic inclusions",
+      "lighting": "Natural side light grazing texture, shallow DOF, soft bokeh",
+      "transition_intent": "Pull back from macro edge to reveal warm workshop interior through arched windows",
+      "prompt": "Photorealistic macro cinematography continuing seamlessly from the previous outdoor glass-plate shot, 720p, 16:9. Begin on the same fused-glass surface among stones — seed bubbles, amber-gold crystalline interior, clear polished rim — exactly as in references. Slow arc around the glass edge with shallow depth of field; camera glides along the curved rim revealing suspended bubbles, rippled translucent layers, and sand-like inclusions. Natural side light grazes texture; no fantasy materials. Continue into intimate study of a second real piece: charcoal-silver metallic leaf patterns fused within clear glass, organic dendritic textures. Premium luxury craft ad aesthetic, realistic reflections, soft green moss bokeh. Camera gently pulls back and drifts toward warm interior light visible through stone arches — ending on composition matching the workshop end reference, ready to enter the making space in the next segment. Preserve exact craft identity from reference photos only."
+    },
+    {
+      "id": "segment-03-workshop",
+      "timecode": "0:30–0:45",
+      "start_frame": "prior_segment_last_frame OR workshops/w1.jpg",
+      "end_frame": "shop/patera-unikat-1.jpg",
+      "reference_images": [
+        "workshops/w1.jpg",
+        "workshops/w2.jpg",
+        "studio/studio-3.jpg",
+        "studio/maja.jpg"
+      ],
+      "camera": "Smooth gimbal move from wide workshop interior to worktable detail, lateral drift past windows and tools",
+      "lighting": "Warm natural window light, pendant lamp glow, authentic interior shadows",
+      "transition_intent": "Camera settles on finished piece on whitewashed wood — bridge to product beauty",
+      "prompt": "Interior workshop sequence continuing seamlessly from prior shot, photorealistic cinematic 720p, 16:9. Enter the real Szklana Kuźnia making space: rough stone walls, arched window openings, dark wooden ceiling beams, long weathered worktable with paint jars, brushes, and colored glass samples — match exact room layout from references. Warm natural window light mixes with a single pendant lamp; dust motes in air. Smooth gimbal drift from wide interior across the active bench: hands arranging glass, authentic tools, shallow depth of field. Documentary-real, premium agency tone — no CGI props, no invented furniture. Camera glides laterally past kiln area and window light toward a finished fused-glass platter resting on whitewashed wooden planks — metallic crystalline interior pattern exactly as in shop reference. End frame matches end reference composition, ready for curated product beauty in the next segment."
+    },
+    {
+      "id": "segment-04-products-hero",
+      "timecode": "0:45–1:00",
+      "start_frame": "prior_segment_last_frame OR shop/patera-unikat-1.jpg",
+      "end_frame": "portfolio/p22.jpg",
+      "reference_images": [
+        "shop/patera-unikat-1.jpg",
+        "shop/miseczki-1.jpg",
+        "shop/patera-rozowa-1.jpg",
+        "museum/m01.jpg",
+        "portfolio/p20.jpg"
+      ],
+      "camera": "Slow orbital tabletop move, gentle rack focus between products, final dramatic hero push-in",
+      "lighting": "Soft studio-natural light, subtle specular roll across glass, background falling to warm neutral",
+      "transition_intent": "Hero finale — stable, polished closing frame like luxury brand end card",
+      "prompt": "Luxury product beauty finale continuing seamlessly from prior workshop shot, photorealistic 720p, 16:9. Slow orbital move around real shop pieces on neutral whitewashed wood surface: unikatowe patery with metallic crystalline interiors, frosted miseczki bowls with organic wavy rims, purple gallery bowls — exact shapes and colors from references. Soft natural-studio light, shallow depth of field, gentle rack focus between two products. Subtle specular highlights roll across fused glass surfaces. Transition to gallery hero: deep purple hand-blown bowls on display pedestals, then final slow dramatic push-in on the signature centerpiece bowl — rich organic rim, seed bubbles, amber and metallic tones — background softly falling to dark warm neutral. Camera settles on iconic hero framing matching end reference. Premium award-winning agency campaign closing energy: confident, quiet, mastercrafted. Exact object identity from source images only. Hold final frame stable."
+    }
+  ]
+}

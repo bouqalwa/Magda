@@ -1,0 +1,112 @@
+[
+  {
+    "id": "01-outdoor",
+    "duration": 4,
+    "trim": 3,
+    "start": "studio/studio-1.jpg",
+    "end": "banners/ban1.jpg",
+    "refs": [
+      "studio/weranda.jpg",
+      "studio/szk.jpg",
+      "studio/studio-2.jpg",
+      "studio/studio-3.jpg",
+      "banners/ban2.jpg",
+      "banners/ban3.jpg",
+      "banners/ei.jpg",
+      "banners/tr2.jpg",
+      "banners/doportfolio.jpg",
+      "portfolio/p10.jpg",
+      "portfolio/p22.jpg",
+      "museum/m05.jpg"
+    ],
+    "prompt": "Award-winning cinematic brand film, photorealistic 720p. Opening on the real Szklana Kuźnia estate at the foot of the Izera Mountains: soft golden-hour natural light, gentle slow dolly forward across green lawn toward the stone-and-stucco workshop house, shallow depth of field. Match the exact architecture, materials, and landscape from the references — no invented buildings. A woman artist in apron carries a real textured fused-glass panel; white dogs move naturally in the background. Cut to intimate close-up of the same glass surface: rippled translucent layers, sand-like inclusions, crisp specular highlights. Premium agency color grade, realistic textures, smooth stabilized camera, seamless continuity. Preserve identity of every object from reference photos only."
+  },
+  {
+    "id": "02-macro",
+    "duration": 4,
+    "trim": 3,
+    "start": "banners/szklo.jpg",
+    "end": "portfolio/p10.jpg",
+    "refs": [
+      "portfolio/p1.jpg",
+      "portfolio/p2.jpg",
+      "portfolio/p3.jpg",
+      "portfolio/p4.jpg",
+      "portfolio/p5.jpg",
+      "portfolio/p6.jpg",
+      "portfolio/p7.jpg",
+      "portfolio/p8.jpg",
+      "portfolio/p9.jpg",
+      "museum/m04a.jpg",
+      "museum/m04b.jpg",
+      "workshops/w5.jpg"
+    ],
+    "prompt": "Photorealistic macro cinematography, 720p, shallow depth of field. Slow arc around real fused-glass artworks: rugged charcoal-silver exteriors, smooth amber interiors, suspended bubbles, crystalline ridges — exactly as in references. Natural side light grazing texture; no fantasy materials. Camera glides from glass edge into molten-looking surface detail, then reveals a second real piece (bowl/plate) with identical craft identity. Premium luxury craft ad, realistic reflections, soft bokeh background, smooth motion, frame ends matching the provided end reference composition."
+  },
+  {
+    "id": "03-workshop",
+    "duration": 4,
+    "trim": 3,
+    "start": "studio/studio-3.jpg",
+    "end": "workshops/w2.jpg",
+    "refs": [
+      "studio/studio-2.jpg",
+      "studio/studio-4.jpg",
+      "studio/maja.jpg",
+      "studio/timm.jpg",
+      "workshops/w1.jpg",
+      "workshops/w3.jpg",
+      "workshops/w4.jpg",
+      "workshops/w6.jpg",
+      "workshops/w7.jpg",
+      "workshops/w8.jpg",
+      "workshops/w9.jpg",
+      "workshops/w10.jpg"
+    ],
+    "prompt": "Interior workshop sequence, photorealistic cinematic 720p. Warm natural window light inside the real Szklana Kuźnia studio: kilns, worktables, tools, glass sheets, artists' hands cutting and painting — match exact room layout and objects from references only. Smooth gimbal move from wide interior (pracownia) into active fusing workshop moment: participants at benches, colored glass on light table, shallow DOF. Dust motes, authentic textures, no CGI props. Premium documentary-agency tone, seamless match to prior shot's last frame energy."
+  },
+  {
+    "id": "04-products",
+    "duration": 4,
+    "trim": 3,
+    "start": "shop/patera-unikat-1.jpg",
+    "end": "shop/miseczki-1.jpg",
+    "refs": [
+      "shop/patera-unikat-2.jpg",
+      "shop/patera-2-1.jpg",
+      "shop/patera-2-2.jpg",
+      "shop/patera-rozowa-1.jpg",
+      "shop/patera-rozowa-2.jpg",
+      "shop/miseczki-2.jpg",
+      "shop/miseczki-3.jpg",
+      "shop/miseczki-4.jpg",
+      "portfolio/p11.jpg",
+      "portfolio/p12.jpg",
+      "portfolio/p13.jpg",
+      "portfolio/p14.jpg"
+    ],
+    "prompt": "Luxury product beauty pass, photorealistic 720p tabletop cinematography. Slow orbital move around real shop pieces — unikatowe patery and miseczki — on neutral surface, soft studio-natural light, shallow depth of field, true colors and shapes from references. Gentle rack focus between two products; subtle specular roll across fused glass. High-end e-commerce campaign aesthetic grounded in real photos; no invented shapes. Smooth motion, pristine clarity, ends on composition matching end reference."
+  },
+  {
+    "id": "05-hero",
+    "duration": 4,
+    "trim": 3,
+    "start": "portfolio/p1.jpg",
+    "end": "portfolio/p22.jpg",
+    "refs": [
+      "portfolio/p10.jpg",
+      "portfolio/p15.jpg",
+      "portfolio/p16.jpg",
+      "portfolio/p17.jpg",
+      "portfolio/p18.jpg",
+      "portfolio/p19.jpg",
+      "portfolio/p20.jpg",
+      "portfolio/p21.jpg",
+      "portfolio/p23.jpg",
+      "portfolio/p24.jpg",
+      "portfolio/p25.jpg",
+      "logo/logo.png"
+    ],
+    "prompt": "Hero finale, photorealistic 720p cinematic climax. Slow dramatic push-in on the signature fused-glass centerpiece from references (rich bowl/plate with organic metallic rim), natural light, shallow DOF, background softly falling to dark warm neutral. Subtle iridescent caustics on glass; camera settles on iconic hero framing matching end reference. Premium award-winning agency campaign end card energy — confident, quiet, mastercrafted. Exact object identity from source images only; no new objects."
+  }
+]
